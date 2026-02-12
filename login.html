@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Login Page</title>
+  <link rel="stylesheet" href="style1.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="login-card">
+      <h2 class="title">Welcome Back</h2>
+      <p class="subtitle">Login to your account</p>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <input type="text" id="username" required>
+          <label for="username">Username</label>
+        </div>
+        <div class="input-group">
+          <input type="password" id="password" required>
+          <label for="password">Password</label>
+          <span class="toggle-password" id="togglePassword">👁️</span>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+        <p class="signup-text">Don't have an account? <a href="#">Sign Up</a></p>
+      </form>
+    </div>
+    <div class="background-shapes">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>
